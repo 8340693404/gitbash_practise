@@ -11,6 +11,7 @@ public class A_Mock_Autosuggestion {
         WebDriver driver = new ChromeDriver();
         driver.get("https://demowebshop.tricentis.com/books");
         driver.findElement(By.id("small-searchterms")).sendKeys("comp");
+        System.out.println("hiii");
 
     }
 
