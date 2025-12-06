@@ -12,6 +12,7 @@ public class A_Mock_Autosuggestion {
         driver.get("https://demowebshop.tricentis.com/books");
         driver.findElement(By.id("small-searchterms")).sendKeys("comp");
         System.out.println("hiii");
+        System.out.println("hello");
 
     }
 
